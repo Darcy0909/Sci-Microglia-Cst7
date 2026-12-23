@@ -1,9 +1,5 @@
 # Microglial *Cst7* Heterogeneity and Lysosomal Programs After Spinal Cord Injury
 
-Analysis scripts accompanying the manuscript:
-
-> **Single-Cell and Spatial Transcriptomics Characterize Microglial *Cst7* Expression Heterogeneity and Associated Lysosomal Programs After Spinal Cord Injury**
-
 ## Repository Structure
 
 ```text
@@ -40,18 +36,6 @@ All public transcriptomic datasets analyzed by these scripts are available from 
 | `GSE234774` | snRNA-seq & 10x Visium | Crush SCI (`GSM7474487`–`GSM7474488` 7 dpi snRNA-seq; 36 Visium sections across 9 mice) | Skinnider et al., *Nature* 2024 | https://identifiers.org/geo:GSE234774 |
 | `GSE249615` | Bulk RNA-seq | Contusion SCI (3 sham, 3 SCI at 7 dpi: `GSM7951655`–`GSM7951660`) | Ke et al., *Front Cell Neurosci* 2024 | https://identifiers.org/geo:GSE249615 |
 
-## Expected Local Inputs
-
-Place downloaded GEO matrices and metadata files under `data/` in the repository root (or set environment variables `SCI_CST7_DATA_DIR` and `SCI_CST7_OUT_DIR`). Each script checks for its required inputs and stops with a descriptive error if absent:
-
-- `data/sample_metadata_18gsm.csv`: 18-library scRNA-seq manifest exported from `Table S2 Sample Metadata` in Online Resource 1 (`gsm`, `dataset`, `injury_time`, `dpi`).
-- `data/GSE162610/<GSM>/` and `data/GSE189070/<GSM>/`: 10x Genomics count directories downloaded from GEO.
-- `data/cell_annotation_metadata_table_s15.csv`: cell-level annotations exported from `Table S15 Cell Metadata` in Online Resource 1 (or pre-assembled `data/seurat_final_143947.rds`).
-- `data/microglia_pseudobulk_ensembl_counts.rds`: Ensembl-keyed per-library summed raw microglial UMI matrices (`counts_162`, `counts_189`, preparation factor `prep_162`, and optional `counts_162_excl2081`, `counts_189_excl2081`).
-- `data/microglia_7dpi_three_libraries.rds`: named list (`GSM5904827`, `GSM4955367`, `GSM4955368`) containing raw `counts`, LogNormalize `norm` (`scale.factor = 10000`), and `meta` (`nCount_RNA`, `subtype`, `reassigned_from_astrocyte`).
-- `data/GSE234774/snrna_7dpi_counts.rds` and `snrna_7dpi_metadata.csv`: filtered count matrix and author hierarchical labels for `GSM7474487` and `GSM7474488`.
-- `data/visium_7dpi_12sections_spots.csv`: 7 dpi Visium spot table exported from `Table S14 Visium Spot Data` in Online Resource 1 (plus optional `data/GSE234774/visium_7dpi_counts.rds` to score the six lineage signatures from raw counts).
-- `data/GSE249615/counts_7dpi.rds` and `data/GSE196928/counts_7dpi.rds`: lists containing raw integer `counts`, sample `meta` (`condition`: `Sham`/`SCI`, vehicle arm only for `GSE196928`), and named Entrez mapping vector `entrez_map`.
 
 ## Running the Analysis
 
