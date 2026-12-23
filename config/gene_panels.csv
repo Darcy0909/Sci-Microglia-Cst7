@@ -1,0 +1,14 @@
+category,panel_name,n_genes,genes,notes
+Within-microglia functional module,Phagocytosis,5,Mertk; Trem2; Tyrobp; Cd68; Fcgr1,Cst7 excluded from scoring and background pool
+Within-microglia functional module,Lysosome,7,Ctsb; Ctsd; Ctsl; Ctss; Lamp1; Lamp2; Hexb,Cst7 excluded from scoring and background pool
+Within-microglia functional module,Lipid metabolism,5,Apoe; Lpl; Abca1; Npc2; Lipa,Cst7 excluded from scoring and background pool
+Within-microglia functional module,Inflammatory response,5,Tnf; Il1b; Cxcl2; Ccl3; Nfkbia,Cst7 excluded from scoring and background pool
+Microglial activation covariate,Homeostatic signature,10,P2ry12; Tmem119; Cx3cr1; Siglech; Gpr34; Sall1; Olfml3; P2ry13; Selplg; Fcrls,Non-overlapping with functional modules and Cst7
+Microglial activation covariate,Injury-activation signature,11,Spp1; Gpnmb; Igf1; Itgax; Fabp5; Lgals3; Cd9; Fth1; Ftl1; Cd44; Vim,11 retained markers (Clec7a absent); 9 genes in unified comparator score after excluding Spp1 and Gpnmb
+Comparator gene panel,Injury-upregulated comparators,9,Cst7; Gpnmb; Ms4a7; Cd5l; Spp1; Ch25h; Wfdc17; Ifi27l2a; Top2a,Evaluated under unified activation-adjusted continuous and binary frameworks
+Spatial lineage covariate,Microglia,8,P2ry12; Tmem119; Siglech; Cx3cr1; Sall1; Gpr34; Fcrls; Olfml3,Non-overlapping with Cst7 and spatial GO outcome modules
+Spatial lineage covariate,Infiltrating macrophage,8,Ccr2; Plac8; Ly6c2; Ms4a7; Pf4; Mrc1; F13a1; Cd163,Non-overlapping with Cst7 and spatial GO outcome modules
+Spatial lineage covariate,Astrocyte,7,Aqp4; Aldh1l1; Slc1a3; Sox9; Gja1; S100b; Acsbg1,Non-overlapping with Cst7 and spatial GO outcome modules
+Spatial lineage covariate,Oligodendrocyte,8,Mbp; Plp1; Mog; Mag; Mobp; Cnp; Ermn; Opalin,Non-overlapping with Cst7 and spatial GO outcome modules
+Spatial lineage covariate,Neuron,8,Snap25; Syt1; Rbfox3; Slc17a6; Gad1; Nefl; Nefm; Tubb3,Non-overlapping with Cst7 and spatial GO outcome modules
+Spatial lineage covariate,Vascular and stromal,7,Cldn5; Pecam1; Flt1; Col1a1; Col1a2; Dcn; Lum,Non-overlapping with Cst7 and spatial GO outcome modules
